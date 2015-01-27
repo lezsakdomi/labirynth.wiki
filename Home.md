@@ -1,4 +1,4 @@
-Üdvözöllek Hedvig labirintusában!
-
-A történethez kattints [ide>>>](T%C3%B6rt%C3%A9net)
-Ha nem érdekel se a részletes leírás, se a dokumentáció, kattints [ide>>>](Gyorstalpal%C3%B3)
+Üdvözöllek Hedvig labirintusában!<br>
+<br>
+A történethez kattints <a href="T%C3%B6rt%C3%A9net">ide&gt;&gt;&gt;</a><br>
+Ha nem érdekel se a részletes leírás, se a dokumentáció, kattints <a href="Gyorstalpal%C3%B3">ide&gt;&gt;&gt;</a><br>
