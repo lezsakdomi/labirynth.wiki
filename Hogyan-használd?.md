@@ -14,3 +14,5 @@ A következő gyorsbillentyűk megengedettek:
 A beállítások módosítása jelenleg csak a **main.ini** szerkeszésével lehetségesek. Ajánlott szerkesztő: **Notepad++**
 
 Most, hogy mindent elolvastál, [le is töltheted>>>](https://github.com/lezsakdomi/labirynth/archive/master.zip)
+
+#Jó játékot!
