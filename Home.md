@@ -10,4 +10,4 @@ Itt az iránítást találhatod, és ha nem érdekel se a részletes leírás, s
 Welcome in the Labirynth of Hedvig!<br>
 <br>
 If you want to read the story, click <a href="History">here&gt;&gt;&gt;</a><br>
-You can find there the control of the game.  <a href="Gyorstalpal%C3%B3">ide&gt;&gt;&gt;</a><br>
+You can find there the control of the game.  <a href="Controls and everything">ide&gt;&gt;&gt;</a><br>
