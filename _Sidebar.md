@@ -1,5 +1,4 @@
 Magyar/Magyar<br>
-<br>
 <a href=Home>Kezdőlap</a><br>
 <a href="Hogyan használd?">Irányítás</a><br>
 <br>
