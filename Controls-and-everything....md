@@ -1,1 +1,1 @@
-Wait please!
+When you start the game YOU MUST TO LOAD THE MAP: **PRESS THE NUMBER OF THE MAP ON YOUR KEYBOARD**
