@@ -1,5 +1,5 @@
 Magyar/Magyar<br>
-<a href=Home>Kezdőlap</a><br>
+<a href=Kezdőlap>Kezdőlap</a><br>
 <a href="Hogyan használd?">Irányítás</a><br>
 <br>
 English/Angol<br>
