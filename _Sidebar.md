@@ -6,3 +6,4 @@ Magyar/Magyar<br>
 English/Angol<br>
 <a href=Home>Home</a><br>
 <a href="History">Story</a><br>
+<a href="Controls and everything...">Controls and everything</a><br>
