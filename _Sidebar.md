@@ -10,4 +10,4 @@ English/Angol<br>
 <a href="History">Story</a><br>
 <a href="Controls and everything...">Controls and everything</a><br>
 <a href="History of the game">History of the game</a><br>
-<a href=Before you start>Before you start</a><br>
+<a href="Before you start">Before you start</a><br>
