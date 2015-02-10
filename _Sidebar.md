@@ -3,6 +3,7 @@ Magyar/Magyar<br>
 <a href="Hogyan-használd%3F">Hogyan használd?</a><br>
 <a href=Történet>Történet</a><br>
 <a href="A játék története">A játék története</a><br>
+<a href=Gyorstalpaló>Gyorstalpaló</a><br>
 <br>
 English/Angol<br>
 <a href=Home>Home</a><br>
