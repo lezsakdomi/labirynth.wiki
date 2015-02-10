@@ -2,10 +2,10 @@ Magyar/Magyar<br>
 <a href=Kezdőlap>Kezdőlap</a><br>
 <a href="Hogyan használd?">Irányítás</a><br>
 <a href=Történet>Történet</a><br>
-<a href=A játék története>Történet</a><br>
+<a href=        >A játék története</a><br>
 <br>
 English/Angol<br>
 <a href=Home>Home</a><br>
 <a href="History">Story</a><br>
 <a href="Controls and everything...">Controls and everything</a><br>
-<a href="History of the game">Story</a><br>
+<a href="">History of the game</a><br>
