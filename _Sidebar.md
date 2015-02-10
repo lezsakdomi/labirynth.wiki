@@ -2,7 +2,7 @@ Magyar/Magyar<br>
 <a href=Kezdőlap>Kezdőlap</a><br>
 <a href="Hogyan használd?">Irányítás</a><br>
 <a href=Történet>Történet</a><br>
-<a href=A játék története>A játék története</a><br>
+<a href="A játék története">A játék története</a><br>
 <br>
 English/Angol<br>
 <a href=Home>Home</a><br>
