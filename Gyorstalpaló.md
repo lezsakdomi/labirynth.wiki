@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/lezsakdomi/labirynth/master/assets/images/jelmagy.png" alt="Irányítás: WASD. Ehhez a programhoz nem szükséges egér, így az Í és C gombokkal foroghatsz."><br>
+<img src="http://postimg.org/image/3r0d1b32l/" alt="Irányítás: WASD. Ehhez a programhoz nem szükséges egér, így az Í és C gombokkal foroghatsz."><br>
 A játék kezdetén <b>be kell tölteni a pályát</b>: <b>Nyomd le a pálya számát a billentyűzeten!</b><br>
 <br>
 A térképen a csapdákat pirossal jelöltük, a pélya végét pedig zöldel határoztuk meg.
