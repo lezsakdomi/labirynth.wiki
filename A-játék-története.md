@@ -1,1 +1,1 @@
-Várj
+Egy informatika órai feladat által jött létre ez a játék. Az igazi programozó Lezsák Domonkos volt, segített neki még Adravecz Balázs és Király Róbert. Az irányító Gádor Barnabás, a GitHub wiki szerkesztői pedig Makszin Mátyás és Székely márton volt. Adravecz Balázs az angol fordításban segített sokat.
